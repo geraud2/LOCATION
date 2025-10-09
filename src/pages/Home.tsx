@@ -2,16 +2,13 @@ import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Search, MapPin, Star, Users, Home, Shield, Heart, Eye } from 'lucide-react';
 import { supabase, Neighborhood, Room } from '../lib/supabase';
+import { InteractiveMap } from '../components/InteractiveMap';
 import { NeighborhoodCard } from '../components/NeighborhoodCard';
 import { RoomCard } from '../components/RoomCard';
 import { Button } from '../components/Button';
 import { Input } from '../components/Input';
 import { motion } from 'framer-motion';
-// Ajoute cette importation en haut
-import { InteractiveMap } from '../components/InteractiveMap';
 
-// Dans le return de HomePage, ajoute cette section après "Popular Cities"
-<InteractiveMap />
 interface City {
   id: number;
   name: string;
@@ -313,6 +310,9 @@ export function HomePage() {
           </motion.div>
         </div>
       </section>
+
+      {/* 🗺️ Carte Interactive */}
+      <InteractiveMap />
 
       {/* How It Works */}
       <section className="py-16 sm:py-20 bg-teal-50">
