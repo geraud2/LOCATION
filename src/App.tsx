@@ -9,6 +9,9 @@ import { Search } from './pages/Search';
 import { Login } from './pages/Login';
 import { Register } from './pages/Register';
 import { Dashboard } from './pages/Dashboard';
+import { Villes } from './pages/Villes'; // AJOUTE CET IMPORT
+
+// Dans tes routes, ajoute :
 
 function App() {
   return (
@@ -25,6 +28,7 @@ function App() {
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<Register />} />
             <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/villes" element={<Villes />} />
           </Routes>
         </div>
       </Router>
