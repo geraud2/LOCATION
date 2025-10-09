@@ -7,7 +7,11 @@ import { RoomCard } from '../components/RoomCard';
 import { Button } from '../components/Button';
 import { Input } from '../components/Input';
 import { motion } from 'framer-motion';
+// Ajoute cette importation en haut
+import { InteractiveMap } from '../components/InteractiveMap';
 
+// Dans le return de HomePage, ajoute cette section après "Popular Cities"
+<InteractiveMap />
 interface City {
   id: number;
   name: string;
